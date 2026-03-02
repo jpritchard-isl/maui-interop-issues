@@ -1,0 +1,70 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net10.0-android</TargetFramework>
+    <SupportedOSPlatformVersion>33.0</SupportedOSPlatformVersion>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <!--
+      Enable trim analyzers for Android class libraries.
+      To learn more, see: https://learn.microsoft.com/dotnet/core/deploying/trimming/prepare-libraries-for-trimming
+    -->
+    <IsTrimmable>false</IsTrimmable>
+    <PackageOutputPath>$(OutputPath)..\..\..\ISL.NuGet.private</PackageOutputPath>
+    <GeneratePackageOnBuild>True</GeneratePackageOnBuild>
+    <Version>0.1.1.0-beta</Version>
+    <PackageId>ISL.Mapbox.ThinBindings10.MAUI</PackageId>
+    <Title>ISL.Mapbox.ThinBindings10.MAUI</Title>
+    <!--
+      NOTE: you can simply add .aar or .jar files in this directory to be included in the project.
+      To learn more, see: https://learn.microsoft.com/dotnet/maui/migration/android-binding-projects
+    -->
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="Square.OkHttp3" Version="4.10.0.1" />
+    <PackageReference Include="Xamarin.Kotlin.Android.Extensions.Runtime.Library" Version="2.2.10.1" />
+    <PackageReference Include="Xamarin.Kotlin.StdLib" Version="2.3.0.1" />
+    <PackageReference Include="Xamarin.Kotlin.StdLib.Common" Version="2.0.21.6" />
+    <PackageReference Include="Xamarin.KotlinX.Coroutines.Android" Version="1.10.2.2" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <AndroidLibrary Update="./JarsAndAars/com.mapbox.annotation.annotation-0.3.0.jar" Bind="false" Pack="true" />
+    <AndroidLibrary Update="./JarsAndAars/com.mapbox.base.annotations-0.12.0.jar" Bind="false" Pack="true" />
+    <AndroidLibrary Update="./JarsAndAars/com.mapbox.base.common-0.12.0.aar" Bind="false" Pack="true" />
+    <AndroidLibrary Update="./JarsAndAars/com.mapbox.common.common-ndk27-24.18.2.aar" Bind="false" Pack="true" />
+    <AndroidLibrary Update="./JarsAndAars/com.mapbox.common.loader-0.12.0.aar" Bind="false" Pack="true" />
+    <AndroidLibrary Update="./JarsAndAars/com.mapbox.common.logger-0.12.0.aar" Bind="false" Pack="true" />
+    <AndroidLibrary Update="./JarsAndAars/com.mapbox.extension.maps-localization-ndk27-11.18.2.aar" Bind="false" Pack="true" />
+    <AndroidLibrary Update="./JarsAndAars/com.mapbox.extension.maps-style-ndk27-11.18.2.aar" Bind="false" Pack="true" />
+    <AndroidLibrary Update="./JarsAndAars/com.mapbox.mapboxsdk.mapbox-android-gestures-0.9.2.aar" Bind="false" Pack="true" />
+    <AndroidLibrary Update="./JarsAndAars/com.mapbox.mapboxsdk.mapbox-sdk-geojson-7.7.0.jar" Bind="false" Pack="true" />
+    <AndroidLibrary Update="./JarsAndAars/com.mapbox.mapboxsdk.mapbox-sdk-turf-7.7.0.jar" Bind="false" Pack="true" />
+    <AndroidLibrary Update="./JarsAndAars/com.mapbox.maps.android-core-ndk27-11.18.2.aar" Bind="false" Pack="true" />
+    <AndroidLibrary Update="./JarsAndAars/com.mapbox.maps.android-ndk27-11.18.2.aar" Bind="false" Pack="true" />
+    <AndroidLibrary Update="./JarsAndAars/com.mapbox.maps.base-ndk27-11.18.2.aar" Bind="false" Pack="true" />
+    <AndroidLibrary Update="./JarsAndAars/com.mapbox.module.maps-telemetry-ndk27-11.18.2.aar" Bind="false" Pack="true" />
+    <AndroidLibrary Update="./JarsAndAars/com.mapbox.plugin.maps-animation-ndk27-11.18.2.aar" Bind="false" Pack="true" />
+    <AndroidLibrary Update="./JarsAndAars/com.mapbox.plugin.maps-annotation-ndk27-11.18.2.aar" Bind="false" Pack="true" />
+    <AndroidLibrary Update="./JarsAndAars/com.mapbox.plugin.maps-attribution-ndk27-11.18.2.aar" Bind="false" Pack="true" />
+    <AndroidLibrary Update="./JarsAndAars/com.mapbox.plugin.maps-compass-ndk27-11.18.2.aar" Bind="false" Pack="true" />
+    <AndroidLibrary Update="./JarsAndAars/com.mapbox.plugin.maps-gestures-ndk27-11.18.2.aar" Bind="false" Pack="true" />
+    <AndroidLibrary Update="./JarsAndAars/com.mapbox.plugin.maps-indoorselector-ndk27-11.18.2.aar" Bind="false" Pack="true" />
+    <AndroidLibrary Update="./JarsAndAars/com.mapbox.plugin.maps-lifecycle-ndk27-11.18.2.aar" Bind="false" Pack="true" />
+    <AndroidLibrary Update="./JarsAndAars/com.mapbox.plugin.maps-locationcomponent-ndk27-11.18.2.aar" Bind="false" Pack="true" />
+    <AndroidLibrary Update="./JarsAndAars/com.mapbox.plugin.maps-logo-ndk27-11.18.2.aar" Bind="false" Pack="true" />
+    <AndroidLibrary Update="./JarsAndAars/com.mapbox.plugin.maps-overlay-ndk27-11.18.2.aar" Bind="false" Pack="true" />
+    <AndroidLibrary Update="./JarsAndAars/com.mapbox.plugin.maps-scalebar-ndk27-11.18.2.aar" Bind="false" Pack="true" />
+    <AndroidLibrary Update="./JarsAndAars/com.mapbox.plugin.maps-viewport-ndk27-11.18.2.aar" Bind="false" Pack="true" />
+
+  </ItemGroup>
+	<!--<ItemGroup>
+		<AndroidGradleProject Include="../../../ISL.SmartSuite.ThinBindings.Android/build.gradle">
+			<ModuleName>MapRendererKotlin</ModuleName>
+			--><!-- Metadata applicable to @(AndroidLibrary) will be used if set, otherwise the following defaults will be used:
+        <Bind>true</Bind>
+        <Pack>true</Pack>
+        --><!--
+		</AndroidGradleProject>
+	</ItemGroup>-->
+
+</Project>
