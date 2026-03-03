@@ -110,12 +110,12 @@ namespace DemoIssueApp.Platforms.Android.FeatureRendering
                     }
                     else if (changeRequired is A2BNavigationSegmentStageProperty navigationSegmentStageProperty)
                     {
-                        var convertedStageProperty = new Isl.Mapbox.Thinbindings.Android.Maprendererkotlin.Map.Layers.A2BNavigationSegmentStageProperty()
-                        {
-                            RouteOrRoadSegmentGuid = UUID.FromString(navigationSegmentStageProperty.RouteSegmentGuid.ToString()),
-                            A2BNavigationSegment = navigationSegmentStageProperty.A2BNavigationSegment.Conv(),
-                        };
-                        convertedList.Add(convertedStageProperty);
+                        //var convertedStageProperty = new Isl.Mapbox.Thinbindings.Android.Maprendererkotlin.Map.Layers.A2BNavigationSegmentStageProperty()
+                        //{
+                        //    RouteOrRoadSegmentGuid = UUID.FromString(navigationSegmentStageProperty.RouteSegmentGuid.ToString()),
+                        //    A2BNavigationSegment = navigationSegmentStageProperty.A2BNavigationSegment.Conv(),
+                        //};
+                        //convertedList.Add(convertedStageProperty);
                         changes++;
                     }
                     else if (changeRequired is A2BNavigationSegmentCompletedProperty navigationSegmentCompletedProperty)
@@ -150,13 +150,13 @@ namespace DemoIssueApp.Platforms.Android.FeatureRendering
                     }
                     else if (changeRequired is ManoeuvreSegmentProperty manoeuvreSegmentProperty)
                     {
-                        var convertedManoeuvreProperty = new Isl.Mapbox.Thinbindings.Android.Maprendererkotlin.Map.Layers.ManoeuvreSegmentProperty()
-                        {
-                            RouteOrRoadSegmentGuid = UUID.FromString(manoeuvreSegmentProperty.RouteSegmentGuid.ToString()),
-                            ManoeuvreRouteSegment = manoeuvreSegmentProperty.ManoeuvreRouteSegment.Conv(),
-                        };
-                        convertedList.Add(convertedManoeuvreProperty);
-                        changes++;
+                        //var convertedManoeuvreProperty = new Isl.Mapbox.Thinbindings.Android.Maprendererkotlin.Map.Layers.ManoeuvreSegmentProperty()
+                        //{
+                        //    RouteOrRoadSegmentGuid = UUID.FromString(manoeuvreSegmentProperty.RouteSegmentGuid.ToString()),
+                        //    ManoeuvreRouteSegment = manoeuvreSegmentProperty.ManoeuvreRouteSegment.Conv(),
+                        //};
+                        //convertedList.Add(convertedManoeuvreProperty);
+                        //changes++;
                     }
                     else if (changeRequired is RoadSegmentHighlightedProperty roadSegmentHighlightedProperty)
                     {

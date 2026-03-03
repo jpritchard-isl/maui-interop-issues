@@ -3,6 +3,7 @@ using ThinSymbolMapFeature = Isl.Mapbox.Thinbindings.Android.Features.SymbolMapF
 using Java.Util;
 using DemoIssueApp.Interfaces.FeatureRendering;
 using DemoIssueApp.Features;
+using Isl.Mapbox.Thinbindings.Android.Positions;
 
 namespace DemoIssueApp.Platforms.Android.FeatureRendering
 {

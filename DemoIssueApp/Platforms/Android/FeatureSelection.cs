@@ -84,8 +84,9 @@ namespace DemoIssueApp.Platforms.Android
 
         public RoadPosition GetRoadPosition(double longitude, double latitude, bool wait = false)
         {
-            var roadPosition = theMapView.FeatureSelection.GetRoadPosition(new Isl.Mapbox.Thinbindings.Android.Positions.GeographicPosition(longitude, latitude), wait).Conv();
-            return roadPosition;
+            throw new NotImplementedException();
+            //var roadPosition = theMapView.FeatureSelection.GetRoadPosition(new Isl.Mapbox.Thinbindings.Android.Positions.GeographicPosition(longitude, latitude), wait).Conv();
+            //return roadPosition;
         }
 
         public void MapClickDetected(Isl.Mapbox.Thinbindings.Android.Positions.MapPosition clickDetected)
